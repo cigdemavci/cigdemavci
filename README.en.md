@@ -10,7 +10,7 @@
 
 Starting a new research or capstone project in our lab? Use this single entry point:
 
-👉 **[Student Onboarding & Usage Handbook (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/README.en.md)** *(Full guide, 5-week lab pack, and Section 8 rubric)*  
+👉 **[Student Onboarding & Usage Handbook (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/README.en.md)** · **[Master Wiki TOC (`WIKI_TOC.md`)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/WIKI_TOC.md)**  
 👉 **[1-Page Student Quick-Start Card](https://github.com/cigdemavci/ise-lab-handbook/blob/main/docs/student-quickstart.md)** · **[UML Architecture & Workflow Diagrams](https://github.com/cigdemavci/ise-lab-handbook/blob/main/docs/visual-architecture-uml.md)**  
 👉 **[Create a Project in One Click (`ise-project-template`)](https://github.com/cigdemavci/ise-project-template/generate)**
 
@@ -23,7 +23,7 @@ All web demonstrators follow a **zero external dependency (zero-CDN)** architect
 | Repository / Project | Description | Links |
 | :--- | :--- | :--- |
 | **[`ise-lab-handbook`](https://github.com/cigdemavci/ise-lab-handbook)** | Student onboarding handbook, **5-week hands-on lab pack**, and **Section 8 competency rubric** (TR / EN) | [Guide (EN)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/README.en.md) · [Labs](https://github.com/cigdemavci/ise-lab-handbook/blob/main/labs/README.md) · [Rubric](https://github.com/cigdemavci/ise-lab-handbook/blob/main/rubric/competency-rubric-en.md) |
-| **[`ise-project-template`](https://github.com/cigdemavci/ise-project-template)** | Agent-Assisted SDLC Assurance template (hooks, `D1–D4` CI gates, mutation, secret scan, `pass^k` eval, App. H experiment kit, 49 tests) | [Template Repo](https://github.com/cigdemavci/ise-project-template) · [Use Template](https://github.com/cigdemavci/ise-project-template/generate) |
+| **[`ise-project-template`](https://github.com/cigdemavci/ise-project-template)** | Agent-Assisted SDLC Assurance template (hooks, `D1–D4` CI gates, mutation, secret scan, `pass^k` eval, App. H experiment kit, 50 tests) | [Template Repo](https://github.com/cigdemavci/ise-project-template) · [Use Template](https://github.com/cigdemavci/ise-project-template/generate) |
 | **[`agent-sdlc-assurance-demonstrator`](https://github.com/cigdemavci/agent-sdlc-assurance-demonstrator)** | Interactive Risk–Gate Matrix, Binding CI Test Lock, GSN/Defeater (`D1–D5`) & `pass@k` vs `pass^k` simulator | [Live Demo (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) |
 | **[`ise-infrastructure-demonstrator`](https://github.com/cigdemavci/ise-infrastructure-demonstrator)** | Unified live simulation for Explainable Architecture, Quantum Reliability, and Gossip Protocol | [Live Demo (EN)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) |
 | **[`research-lab-demonstrator`](https://github.com/cigdemavci/research-lab-demonstrator)** | ECAGP (Emotional Gossip), 6G O-RAN Explainable Cybersecurity, and ClinAssure Medical AI Meta-Assurance | [Live Demo](https://cigdemavci.github.io/research-lab-demonstrator/) |

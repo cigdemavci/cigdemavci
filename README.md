@@ -10,7 +10,7 @@
 
 Yeni bir araştırma veya bitirme projesine başlıyorsanız **tek başlangıç noktanız**:
 
-👉 **[Öğrenci Başlangıç ve Kullanım Rehberi (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook)** *(Tam rehber, 5 haftalık lab paketi ve Bölüm 8 rubriği)*  
+👉 **[Öğrenci Başlangıç ve Kullanım Rehberi (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook)** · **[Wiki İçindekiler (`WIKI_TOC.md`)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/WIKI_TOC.md)**  
 👉 **[Tek Sayfalık Hızlı Başlangıç Kılavuzu](https://github.com/cigdemavci/ise-lab-handbook/blob/main/docs/student-quickstart.md)** · **[UML Mimari & İş Akışı Diyagramları](https://github.com/cigdemavci/ise-lab-handbook/blob/main/docs/visual-architecture-uml.md)**  
 👉 **[Tek Tıkla Yeni Proje Aç (`ise-project-template`)](https://github.com/cigdemavci/ise-project-template/generate)**
 
@@ -23,7 +23,7 @@ Tüm web demonstratörleri **sıfır harici bağımlılık (zero-CDN)** ilkesiyl
 | Depo / Proje | Açıklama | Bağlantılar |
 | :--- | :--- | :--- |
 | **[`ise-lab-handbook`](https://github.com/cigdemavci/ise-lab-handbook)** | Öğrenci başlangıç rehberi, **5 haftalık uygulamalı lab paketi** ve **Bölüm 8 yetkinlik rubriği** (TR / EN) | [Rehber (TR)](https://github.com/cigdemavci/ise-lab-handbook) · [Lablar](https://github.com/cigdemavci/ise-lab-handbook/blob/main/labs/README.md) · [Rubrik](https://github.com/cigdemavci/ise-lab-handbook/blob/main/rubric/competency-rubric-tr.md) |
-| **[`ise-project-template`](https://github.com/cigdemavci/ise-project-template)** | Agent Destekli SDLC Güvence şablonu (hook'lar, `D1–D4` CI kapıları, mutation, secret tarama, `pass^k` eval, Ek H deney kiti, 49 test) | [Şablon Depo](https://github.com/cigdemavci/ise-project-template) · [Use Template](https://github.com/cigdemavci/ise-project-template/generate) |
+| **[`ise-project-template`](https://github.com/cigdemavci/ise-project-template)** | Agent Destekli SDLC Güvence şablonu (hook'lar, `D1–D4` CI kapıları, mutation, secret tarama, `pass^k` eval, Ek H deney kiti, 50 test) | [Şablon Depo](https://github.com/cigdemavci/ise-project-template) · [Use Template](https://github.com/cigdemavci/ise-project-template/generate) |
 | **[`agent-sdlc-assurance-demonstrator`](https://github.com/cigdemavci/agent-sdlc-assurance-demonstrator)** | Risk–Kapı Matrisi, Bağlayıcı CI Test Kilidi, GSN/Defeater (`D1–D5`) ve `pass@k` vs `pass^k` canlı simülatörü | [Canlı Demo (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) |
 | **[`ise-infrastructure-demonstrator`](https://github.com/cigdemavci/ise-infrastructure-demonstrator)** | Explainable Architecture, Quantum Reliability ve Gossip Protocol ortak altyapı simülasyonu | [Canlı Demo (TR)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/?lang=en) |
 | **[`research-lab-demonstrator`](https://github.com/cigdemavci/research-lab-demonstrator)** | ECAGP (Duygusal Dedikodu), 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure Tıbbi YZ Meta-Güvence | [Canlı Demo](https://cigdemavci.github.io/research-lab-demonstrator/) |
