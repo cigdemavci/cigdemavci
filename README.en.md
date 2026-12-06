@@ -1,0 +1,37 @@
+# Dr. Çiğdem Avcı Research Lab
+
+> 🇹🇷 **[Türkçe Profil (`README.md`)](README.md)** · 🇬🇧 **English (Active)**  
+> **TOBB University of Economics and Technology (TOBB ETÜ)** · Department of Computer Engineering  
+> *Intelligent Software Engineering · Explainable Architecture · Agent-Assisted SDLC Assurance · Quantum Reliability · Multi-Agent Systems*
+
+---
+
+### 🎓 For Lab Students & Collaborators (Start Here!)
+
+Starting a new research or capstone project in our lab? Use this single entry point:
+
+👉 **[Student Onboarding & Usage Handbook (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/README.en.md)** *(20-minute setup, AI tool adapters, daily PR/risk workflow, and weekly meeting checklist)*  
+👉 **[Create a Project in One Click (`ise-project-template`)](https://github.com/cigdemavci/ise-project-template/generate)**
+
+---
+
+### 🚀 Open-Source Infrastructure & Live Interactive Demonstrators
+
+All web demonstrators follow a **zero external dependency (zero-CDN)** architecture and run directly in the browser with no installation.
+
+| Repository / Project | Description | Links |
+| :--- | :--- | :--- |
+| **[`ise-lab-handbook`](https://github.com/cigdemavci/ise-lab-handbook)** | Student onboarding handbook, AI tool setup, and weekly lab engineering workflow (TR / EN) | [Guide (EN)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/README.en.md) · [Rehber (TR)](https://github.com/cigdemavci/ise-lab-handbook) |
+| **[`ise-project-template`](https://github.com/cigdemavci/ise-project-template)** | Agent-Assisted SDLC Assurance template repository (`AGENTS.md`, local hooks, binding CI gates, 27 tests) | [Template Repo](https://github.com/cigdemavci/ise-project-template) · [Use Template](https://github.com/cigdemavci/ise-project-template/generate) |
+| **[`agent-sdlc-assurance-demonstrator`](https://github.com/cigdemavci/agent-sdlc-assurance-demonstrator)** | Interactive Risk–Gate Matrix, Binding CI Test Lock, GSN/Defeater (`D1–D5`) & `pass@k` vs `pass^k` simulator | [Live Demo (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) |
+| **[`ise-infrastructure-demonstrator`](https://github.com/cigdemavci/ise-infrastructure-demonstrator)** | Unified live simulation for Explainable Architecture, Quantum Reliability, and Gossip Protocol | [Live Demo (EN)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) |
+| **[`research-lab-demonstrator`](https://github.com/cigdemavci/research-lab-demonstrator)** | ECAGP (Emotional Gossip), 6G O-RAN Explainable Cybersecurity, and ClinAssure Medical AI Meta-Assurance | [Live Demo](https://cigdemavci.github.io/research-lab-demonstrator/) |
+
+---
+
+### 🔬 Research Pillars
+
+- **Agent-Assisted Software Engineering Assurance:** Risk–Gate matrices, deterministic binding CI test locks, GSN v3 & eliminative defeater cases (Assurance 2.0), and cross-family model verification.
+- **Explainable Software & Cybersecurity Architecture:** Formal EAL evidence chains (`R → Q → S → C → T → A`) from requirements to components, and closed-loop 6G O-RAN security.
+- **Stochastic Reliability & Quantum Software Engineering:** `pass@k` vs `pass^k` consistency analysis, NISQ circuit reliability, and hybrid quantum-classical optimization.
+- **Multi-Agent Protocols & Clinical AI Governance:** Emotional Contagion-Aware Gossip Protocols (ECAGP) and high-risk medical AI meta-assurance (ClinAssure).

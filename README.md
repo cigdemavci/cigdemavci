@@ -1,0 +1,37 @@
+# Dr. Çiğdem Avcı Research Lab
+
+> 🇹🇷 **Türkçe (Aktif)** · 🇬🇧 **[English Profile (`README.en.md`)](README.en.md)**  
+> **TOBB Ekonomi ve Teknoloji Üniversitesi** · Bilgisayar Mühendisliği Bölümü  
+> *Intelligent Software Engineering · Explainable Architecture · Agent-Assisted SDLC Assurance · Quantum Reliability · Multi-Agent Systems*
+
+---
+
+### 🎓 Laboratuvar Öğrencileri İçin Başlangıç (Buradan Başlayın!)
+
+Yeni bir araştırma veya bitirme projesine başlıyorsanız **tek başlangıç noktanız**:
+
+👉 **[Öğrenci Başlangıç ve Kullanım Rehberi (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook)** *(20 dakikalık kurulum, araç ayarları, günlük PR/risk kuralları ve haftalık toplantı kontrol listesi)*  
+👉 **[Tek Tıkla Yeni Proje Aç (`ise-project-template`)](https://github.com/cigdemavci/ise-project-template/generate)**
+
+---
+
+### 🚀 Açık Kaynak Altyapı ve Canlı Etkileşimli Demonstratörler
+
+Tüm web demonstratörleri **sıfır harici bağımlılık (zero-CDN)** ilkesiyle çalışır; tarayıcıda kurulumsuz açılır.
+
+| Depo / Proje | Açıklama | Bağlantılar |
+| :--- | :--- | :--- |
+| **[`ise-lab-handbook`](https://github.com/cigdemavci/ise-lab-handbook)** | Laboratuvar öğrenci başlangıç rehberi, AI araç kurulumu ve haftalık çalışma disiplini (TR / EN) | [Rehber (TR)](https://github.com/cigdemavci/ise-lab-handbook) · [Guide (EN)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/README.en.md) |
+| **[`ise-project-template`](https://github.com/cigdemavci/ise-project-template)** | Agent Destekli SDLC Güvence şablon deposu (`AGENTS.md`, yerel hook'lar, bağlayıcı CI kapıları, 27 test) | [Şablon Depo](https://github.com/cigdemavci/ise-project-template) · [Use Template](https://github.com/cigdemavci/ise-project-template/generate) |
+| **[`agent-sdlc-assurance-demonstrator`](https://github.com/cigdemavci/agent-sdlc-assurance-demonstrator)** | Risk–Kapı Matrisi, Bağlayıcı CI Test Kilidi, GSN/Defeater (`D1–D5`) ve `pass@k` vs `pass^k` canlı simülatörü | [Canlı Demo (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) |
+| **[`ise-infrastructure-demonstrator`](https://github.com/cigdemavci/ise-infrastructure-demonstrator)** | Explainable Architecture, Quantum Reliability ve Gossip Protocol ortak altyapı simülasyonu | [Canlı Demo (TR)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/?lang=en) |
+| **[`research-lab-demonstrator`](https://github.com/cigdemavci/research-lab-demonstrator)** | ECAGP (Duygusal Dedikodu), 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure Tıbbi YZ Meta-Güvence | [Canlı Demo](https://cigdemavci.github.io/research-lab-demonstrator/) |
+
+---
+
+### 🔬 Araştırma Odak Alanları
+
+- **Agent Destekli Yazılım Mühendisliği Güvencesi (Agent-Assisted SDLC):** Risk–Kapı matrisleri, deterministik CI test kilitleri, GSN v3 & çürütülebilir defeater argümanları (Assurance 2.0), çapraz model ailesi doğrulaması.
+- **Açıklanabilir Yazılım ve Siber Güvenlik Mimarisi:** Gereksinimden mimari kararlara ve bileşenlere izlenebilir EAL kanıt zincirleri (`R → Q → S → C → T → A`), 6G O-RAN kapalı çevrim güvenlik.
+- **Stokastik Güvenilirlik ve Kuantum Yazılım Mühendisliği:** `pass@k` vs `pass^k` tutarlılık analizi, NISQ devre güvenilirliği ve hibrit kuantum-klasik optimizasyon.
+- **Çoklu-Ajan Protokolleri ve Klinik YZ Yönetişimi:** Duygusal dedikodu protokolleri (ECAGP) ve yüksek riskli tıbbi yapay zeka meta-güvencesi (ClinAssure).
