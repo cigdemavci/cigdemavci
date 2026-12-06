@@ -10,7 +10,8 @@
 
 Yeni bir araştırma veya bitirme projesine başlıyorsanız **tek başlangıç noktanız**:
 
-👉 **[Öğrenci Başlangıç ve Kullanım Rehberi (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook)** *(20 dakikalık kurulum, araç ayarları, günlük PR/risk kuralları ve haftalık toplantı kontrol listesi)*  
+👉 **[Öğrenci Başlangıç ve Kullanım Rehberi (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook)** *(Tam rehber, 5 haftalık lab paketi ve Bölüm 8 rubriği)*  
+👉 **[Tek Sayfalık Hızlı Başlangıç Kılavuzu](https://github.com/cigdemavci/ise-lab-handbook/blob/main/docs/student-quickstart.md)** · **[UML Mimari & İş Akışı Diyagramları](https://github.com/cigdemavci/ise-lab-handbook/blob/main/docs/visual-architecture-uml.md)**  
 👉 **[Tek Tıkla Yeni Proje Aç (`ise-project-template`)](https://github.com/cigdemavci/ise-project-template/generate)**
 
 ---

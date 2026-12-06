@@ -10,7 +10,8 @@
 
 Starting a new research or capstone project in our lab? Use this single entry point:
 
-👉 **[Student Onboarding & Usage Handbook (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/README.en.md)** *(20-minute setup, AI tool adapters, daily PR/risk workflow, and weekly meeting checklist)*  
+👉 **[Student Onboarding & Usage Handbook (`ise-lab-handbook`)](https://github.com/cigdemavci/ise-lab-handbook/blob/main/README.en.md)** *(Full guide, 5-week lab pack, and Section 8 rubric)*  
+👉 **[1-Page Student Quick-Start Card](https://github.com/cigdemavci/ise-lab-handbook/blob/main/docs/student-quickstart.md)** · **[UML Architecture & Workflow Diagrams](https://github.com/cigdemavci/ise-lab-handbook/blob/main/docs/visual-architecture-uml.md)**  
 👉 **[Create a Project in One Click (`ise-project-template`)](https://github.com/cigdemavci/ise-project-template/generate)**
 
 ---
