@@ -26,7 +26,7 @@ All web demonstrators follow a **zero external dependency (zero-CDN)** architect
 | **[`ise-project-template`](https://github.com/cigdemavci/ise-project-template)** | Agent-Assisted SDLC Assurance template (`bootstrap.sh`, reusable CI, `D1–D4`, mutation, `pass^k`, App. H & EGS-CC/ECSS, 60 tests) | [Template Repo](https://github.com/cigdemavci/ise-project-template) · [Use Template](https://github.com/cigdemavci/ise-project-template/generate) |
 | **[`agent-sdlc-assurance-demonstrator`](https://github.com/cigdemavci/agent-sdlc-assurance-demonstrator)** | Interactive Risk–Gate Matrix, Binding CI Test Lock, GSN/Defeater (`D1–D5`) & `pass@k` vs `pass^k` simulator | [Live Demo (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) |
 | **[`ise-infrastructure-demonstrator`](https://github.com/cigdemavci/ise-infrastructure-demo)** | Unified live simulation for Explainable Architecture, Quantum Reliability, and Gossip Protocol | [Live Demo (EN)](https://cigdemavci.github.io/ise-infrastructure-demo/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/ise-infrastructure-demo/) |
-| **[`research-lab-demonstrator`](https://github.com/cigdemavci/research-lab-demo)** | ECAGP (Emotional Gossip), 6G O-RAN Explainable Cybersecurity, and ClinAssure Medical AI Meta-Assurance | [Live Demo](https://cigdemavci.github.io/research-lab-demo/) |
+| **[`research-lab-demonstrator`](https://github.com/cigdemavci/research-lab-demo)** | ECAGP (Emotional Gossip), 6G O-RAN Explainable Cybersecurity, and CheckClin Medical AI Meta-Assurance | [Live Demo](https://cigdemavci.github.io/research-lab-demo/) |
 
 ---
 
@@ -35,4 +35,4 @@ All web demonstrators follow a **zero external dependency (zero-CDN)** architect
 - **Agent-Assisted Software Engineering Assurance:** Risk–Gate matrices, deterministic binding CI test locks, GSN v3 & eliminative defeater cases (Assurance 2.0), and cross-family model verification.
 - **Explainable Software & Cybersecurity Architecture:** Formal EAL evidence chains (`R → Q → S → C → T → A`) from requirements to components, and closed-loop 6G O-RAN security.
 - **Stochastic Reliability & Quantum Software Engineering:** `pass@k` vs `pass^k` consistency analysis, NISQ circuit reliability, and hybrid quantum-classical optimization.
-- **Multi-Agent Protocols & Clinical AI Governance:** Emotional Contagion-Aware Gossip Protocols (ECAGP) and high-risk medical AI meta-assurance (ClinAssure).
+- **Multi-Agent Protocols & Clinical AI Governance:** Emotional Contagion-Aware Gossip Protocols (ECAGP) and high-risk medical AI meta-assurance (CheckClin).
