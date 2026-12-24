@@ -36,3 +36,7 @@ Tüm web demonstratörleri **sıfır harici bağımlılık (zero-CDN)** ilkesiyl
 - **Açıklanabilir Yazılım ve Siber Güvenlik Mimarisi:** Gereksinimden mimari kararlara ve bileşenlere izlenebilir EAL kanıt zincirleri (`R → Q → S → C → T → A`), 6G O-RAN kapalı çevrim güvenlik.
 - **Stokastik Güvenilirlik ve Kuantum Yazılım Mühendisliği:** `pass@k` vs `pass^k` tutarlılık analizi, NISQ devre güvenilirliği ve hibrit kuantum-klasik optimizasyon.
 - **Çoklu-Ajan Protokolleri ve Klinik YZ Yönetişimi:** Duygusal dedikodu protokolleri (ECAGP) ve yüksek riskli tıbbi yapay zeka meta-güvencesi (CheckClin).
+
+## Kalite modeli
+
+[Kalite nitelikleri, kısıtları ve doğrulama planı](docs/quality/QUALITY_MODEL.md) — Önerilen kalite tabanı; mevcut gereksinimler, planlanan kontroller ve çalıştırılmış kabul kanıtları ayrı tutulur.

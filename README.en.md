@@ -36,3 +36,7 @@ All web demonstrators follow a **zero external dependency (zero-CDN)** architect
 - **Explainable Software & Cybersecurity Architecture:** Formal EAL evidence chains (`R → Q → S → C → T → A`) from requirements to components, and closed-loop 6G O-RAN security.
 - **Stochastic Reliability & Quantum Software Engineering:** `pass@k` vs `pass^k` consistency analysis, NISQ circuit reliability, and hybrid quantum-classical optimization.
 - **Multi-Agent Protocols & Clinical AI Governance:** Emotional Contagion-Aware Gossip Protocols (ECAGP) and high-risk medical AI meta-assurance (CheckClin).
+
+## Quality model
+
+[Quality attributes, constraints and verification plan](docs/quality/QUALITY_MODEL.md) — Proposed baseline; existing requirements and planned checks are distinguished from executed acceptance evidence.
